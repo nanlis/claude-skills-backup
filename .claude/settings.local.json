@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(where ccusage:*)",
+      "Bash(command:*)",
+      "Bash(where claude:*)",
+      "Bash(claude:*)",
+      "Bash(node:*)",
+      "Bash(find:*)",
+      "Bash(xargs:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(xcopy:*)",
+      "Bash(copy:*)",
+      "Bash(powershell -Command:*)",
+      "WebFetch(domain:ai.google.dev)"
+    ]
+  }
+}

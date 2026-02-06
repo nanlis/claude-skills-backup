@@ -1,0 +1,87 @@
+# Benchmark Accounts for Learning
+
+## AI Tools & Development
+
+@sama - Sam Altman (OpenAI CEO)
+- Breaking news and strategic insights
+- Learn: how to announce updates with impact
+
+@anthropicai - Anthropic Official
+- Product releases and technical deep dives
+- Learn: clear technical communication
+
+@emollick - Ethan Mollick
+- AI education and practical use cases
+- Learn: making complex concepts accessible
+
+@hardmaru - David Ha
+- AI research and creative applications
+- Learn: technical depth with visual appeal
+
+## Content Creation & Writing
+
+@dickiebush - Dickie Bush
+- Writing frameworks and content strategy
+- Learn: structured thinking and clear frameworks
+
+@dankunlee - Dan Koe
+- Personal development and creator economy
+- Learn: philosophical depth meets practicality
+
+@growth_mummy - Growth Mummy
+- Marketing and growth strategies
+- Learn: data-driven insights presentation
+
+## Chinese Tech/AI Community
+
+@dotey - 宝玉
+- AI news aggregation and commentary
+- Learn: timely updates with personal take
+
+@op7418 - OP7418
+- AI tools testing and reviews
+- Learn: hands-on testing methodology
+
+@Tisoga - Tisoga
+- AI application and workflows
+- Learn: practical use case breakdowns
+
+## Prompt Engineering
+
+@icreatelife - AI Jason
+- Prompt techniques and AI art
+- Learn: visual communication of techniques
+
+@hellolinuxuser - Linux User
+- Technical tutorials and CLI mastery
+- Learn: clear step-by-step instructions
+
+## X Strategy & Meta Content
+
+@swyx - Swyx
+- Developer relations and content strategy
+- Learn: thought leadership positioning
+
+@wes_kao - Wes Kao
+- Communication and positioning
+- Learn: clear argumentation structure
+
+## Usage Notes
+
+1. Don't copy their content - learn their patterns
+2. Analyze what makes their top posts work
+3. Look for:
+   - Hook structures
+   - Information density
+   - Visual aids usage
+   - Engagement patterns
+4. Update this list based on performance data
+
+## Collection Strategy
+
+Use these accounts as sources for `collect_viral.py`:
+```bash
+python collect_viral.py --accounts @sama,@emollick,@dotey --min-views 10000
+```
+
+Last updated: 2026-02-05

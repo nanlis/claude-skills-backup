@@ -1,0 +1,284 @@
+# ppt-generator
+
+**Version**: 1.0.0
+**License**: MIT
+**Author**: Skill-Prompt-Generator System
+**Category**: Productivity / Presentation
+**Status**: ✅ Production Ready
+
+## Description
+
+PPT生成器 - 将任何文本内容转换为精美的HTML PPT演示文稿。基于琉光手稿风格设计规范，支持键盘导航、页面切换动画、下载功能等交互特性。
+
+This skill specializes in converting any text content into beautiful HTML PPT presentations. Based on the "Luminous Manuscript" design system, it supports keyboard navigation, page transition animations, download functionality, and other interactive features.
+
+## Core Capabilities
+
+### 1. 内容解析 (Content Parsing)
+- **Focus**: Parse and structure text content for presentation format
+- **Triggers**: PPT, 演示文稿, 幻灯片, presentation, 帮我做个PPT
+- **Process**:
+  - **Title Recognition**: Extract main title and section headers
+  - **Section Division**: Split content into logical pages
+  - **Bullet Extraction**: Convert list items to presentation points
+  - **Quote Handling**: Format quoted text with special styling
+  - **Page Planning**: Optimize content distribution across slides
+
+### 2. 设计系统应用 (Design System Application)
+- **Focus**: Apply "Luminous Manuscript" design specifications
+- **Triggers**: 设计规范, card.md, 琉光手稿
+- **Process**:
+  - **Typography**: Noto Serif SC (Chinese) + Poppins (English)
+  - **Visual Effects**: Glassmorphism, multi-layer shadows, gradients
+  - **Layout**: Responsive grid system with ample white space
+  - **Animations**: Smooth page transitions and hover effects
+  - **Color System**: Grayscale depth with accent colors
+
+### 3. HTML Generation (HTML Generation)
+- **Focus**: Generate complete, self-contained HTML files
+- **Triggers**: HTML, 生成, 保存
+- **Process**:
+  - **Structure**: Complete HTML5 document with CDN resources
+  - **Navigation**: Keyboard support (arrows + spacebar)
+  - **Interactivity**: Page switching, download buttons, indicators
+  - **Responsiveness**: Adapt to different screen sizes
+  - **Portability**: Single file, no server required
+
+### 4. 归属标记管理 (Attribution Management)
+- **Focus**: Manage brand/ownership display on each slide
+- **Triggers**: 归属, 品牌, 标记
+- **Process**:
+  - **User Query**: Ask for attribution text before generation
+  - **Positioning**: Fixed top-right corner on every slide
+  - **Styling**: Consistent branding across all pages
+  - **Customization**: User-specified text or default
+
+## Usage Examples
+
+### From Existing File
+```
+/ppt-generator 把 product_intro.md 做成 PPT
+```
+
+### From Theme (Generate Content)
+```
+/ppt-generator 生成一个关于 AI 技术的 PPT
+```
+
+### With Custom Output Name
+```
+/ppt-generator 把 report.md 做成 PPT，保存为 annual_report.html
+```
+
+### Quick PPT
+```
+/ppt-generator 帮我做个 PPT
+```
+
+## Output Format
+
+The skill generates a complete HTML PPT file with:
+
+### HTML Structure
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPT Title</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        /* Luminous Manuscript Design System */
+        /* Multi-layer shadows, glassmorphism, gradients, animations */
+    </style>
+</head>
+<body>
+    <!-- Download Button -->
+    <button id="downloadBtn" onclick="downloadSlide()">
+        <i class="fas fa-download"></i> 下载当前页
+    </button>
+
+    <!-- Navigation Buttons -->
+    <button id="prevBtn" class="nav-btn" onclick="prevSlide()">
+        <i class="fas fa-chevron-left"></i> 上一页
+    </button>
+    <button id="nextBtn" class="nav-btn" onclick="nextSlide()">
+        下一页 <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <!-- Page Indicator -->
+    <div class="page-indicator" id="pageIndicator">1 / N</div>
+
+    <!-- Slides -->
+    <div class="slide" id="slide1">
+        <div class="absolute top-6 right-8 brand">[用户归属标记]</div>
+        <!-- Cover content -->
+    </div>
+
+    <div class="slide hidden" id="slide2">
+        <div class="absolute top-6 right-8 brand">[用户归属标记]</div>
+        <!-- Content page -->
+    </div>
+
+    <script>
+        // Page switching logic
+        // Keyboard navigation
+        // Download functionality
+    </script>
+</body>
+</html>
+```
+
+### Visual Features
+- **Glassmorphism**: Frosted glass cards with backdrop blur
+- **Multi-layer Shadows**: 4-layer progressive shadows for depth
+- **Gradients**: Text gradients, background gradients, decorative gradients
+- **Animations**: Smooth page transitions, hover effects
+- **Typography**: Responsive font sizing with optimal line height
+- **White Space**: Ample padding and margins for breathing room
+
+## Integration
+
+### Recommended Workflow
+1. **Input**: User requests PPT generation
+2. **Attribution**: Ask for brand/ownership text
+3. **Content Source**: Read file or generate content outline
+4. **Analysis**: Parse and structure content for presentation
+5. **Design Application**: Apply "Luminous Manuscript" design system
+6. **Generation**: Create complete HTML PPT
+7. **Save**: Write file to disk
+8. **Instructions**: Provide usage guidance
+
+### Related Skills
+- `design-master`: Design style expert (for design principles)
+- `art-master`: Art style expert (for visual aesthetics)
+
+### Parallel Processing
+```bash
+/dispatching-parallel-agents 同时生成多个PPT方案
+```
+
+## Technical Details
+
+### Dependencies
+- **External Resources** (CDN):
+  - TailwindCSS: `https://cdn.tailwindcss.com`
+  - Google Fonts: Noto Serif SC + Poppins
+  - Font Awesome: `https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.js`
+  - html2canvas: `https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js`
+
+- **Allowed Tools**:
+  - `Read`: Read content files
+  - `Write`: Save HTML files
+  - `Edit`: Modify content if needed
+
+### Compatibility
+- Modern browsers (Chrome, Firefox, Safari, Edge)
+- No server required - runs directly in browser
+- Responsive design for different screen sizes
+- Mobile-friendly navigation
+
+### Best Practices
+
+#### ✅ DO (Should Do)
+1. **Always Ask for Attribution First**
+   - This is a mandatory requirement from card.md
+   - Example: "你希望在 PPT 右上角显示什么标记？"
+
+2. **Follow Content Structure Rules**
+   - Use `# Title` for main title (封面)
+   - Use `## Section` for new pages
+   - Use `- Item` for bullet points (max 3-5 per page)
+   - Use `> Quote` for important statements
+
+3. **Apply Complete Design System**
+   - Include all CDN resources
+   - Implement multi-layer shadows
+   - Use glassmorphism effects
+   - Add smooth animations
+
+4. **Optimize Page Layout**
+   - 1 page: Cover (title + subtitle)
+   - 2-N pages: Content (one section per page)
+   - Last page: End page (optional)
+   - Keep content concise (3-5 points max per page)
+
+#### ❌ DON'T (Should Not Do)
+1. **Don't Skip Attribution Question**
+   - ❌ Start generation without asking
+   - ✅ Always ask first: "你希望在 PPT 右上角显示什么标记？"
+
+2. **Don't Overcrowd Pages**
+   - ❌ Too many points on one slide
+   - ✅ Split content across multiple slides
+
+3. **Don't Ignore Design Specifications**
+   - ❌ Use default browser styles
+   - ✅ Apply complete "Luminous Manuscript" system
+
+4. **Don't Create Incomplete Files**
+   - ❌ Missing CDN resources or scripts
+   - ✅ Include all necessary dependencies
+
+### Key Principles
+
+#### Content Structure Logic
+**Every PPT must include:**
+- Attribution mark (top-right corner)
+- Page navigation (keyboard + buttons)
+- Download functionality
+- Page indicator
+
+```python
+# ✅ Correct: Complete PPT structure
+ppt_structure = {
+    'cover': {
+        'title': 'Main Title',
+        'subtitle': 'Subtitle',
+        'attribution': 'User Brand'
+    },
+    'content_pages': [
+        {
+            'section': 'Section 1',
+            'points': ['Point 1', 'Point 2', 'Point 3'],
+            'attribution': 'User Brand'
+        }
+    ],
+    'end_page': {
+        'content': 'Thank you / Contact info',
+        'attribution': 'User Brand'
+    }
+}
+```
+
+#### Page Planning Logic
+**Content distribution rules:**
+- Cover page: Main title + subtitle
+- Content pages: One logical section per page
+- Max 3-5 bullet points per page
+- Quote pages: Special styling for important statements
+- End page: Optional closing/branding
+
+#### Design System Application
+**"Luminous Manuscript" specifications:**
+1. **Typography**: Noto Serif SC (Chinese, bold) + Poppins (English, light)
+2. **Visual Effects**: 4-layer shadows, glassmorphism, gradients
+3. **Layout**: Responsive grid, ample white space
+4. **Interactivity**: Keyboard navigation, hover effects, download
+5. **Color**: Grayscale depth with accent colors
+
+### Version History
+- **1.0.0** (2026-01-26): Initial release with complete PPT generation system
+
+## License
+
+MIT License - Free to use, modify, and distribute.
+
+## Related Skills
+
+- `design-master`: Design style expert
+- `art-master`: Art style expert

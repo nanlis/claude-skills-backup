@@ -1,0 +1,73 @@
+{
+  "id": "ppt-generator",
+  "name": "PPT生成器",
+  "version": "2.0.0",
+  "type": "worker",
+  "status": "production-ready",
+  "created": "2026-01-12",
+  "description": "将文本内容转换为精美的HTML PPT演示文稿，遵循琉光手稿设计规范",
+  "capabilities": [
+    "markdown_to_ppt",
+    "html_generation",
+    "design_application",
+    "interactive_navigation",
+    "slide_download"
+  ],
+  "design_philosophy": "结构性反差 + 视觉层次 + 信息可视化",
+  "visual_style": {
+    "name": "琉光手稿",
+    "features": [
+      "玻璃拟态",
+      "多层阴影",
+      "彩色强调",
+      "网格布局",
+      "响应式设计"
+    ]
+  },
+  "technologies": {
+    "framework": "TailwindCSS",
+    "fonts": ["Noto Serif SC", "Poppins"],
+    "icons": "Font Awesome",
+    "libraries": ["html2canvas"]
+  },
+  "entry_points": {
+    "main": "SKILL.md",
+    "design_spec": "card.md"
+  },
+  "triggers": [
+    "帮我做个PPT",
+    "把内容转化为PPT",
+    "生成演示文稿",
+    "做个幻灯片",
+    "presentation"
+  ],
+  "workflow": [
+    "获取归属标记",
+    "获取内容源",
+    "内容分析与结构化",
+    "应用设计规范",
+    "生成HTML PPT",
+    "保存并提示用户"
+  ],
+  "quality_checklist": [
+    "彩色边框/图标增强视觉",
+    "采用Grid布局",
+    "数据可视化元素",
+    "卡片式设计",
+    "装饰性元素",
+    "引用样式突出",
+    "字体层次分明",
+    "留白充足",
+    "交互流畅",
+    "整体专业有冲击力"
+  ],
+  "dependencies": [],
+  "output_format": "HTML文件（单文件，包含所有样式和脚本）",
+  "browser_support": ["Chrome", "Firefox", "Safari", "Edge"],
+  "next_steps": [
+    "增加更多页面模板",
+    "支持动画效果配置",
+    "添加主题色选择",
+    "优化移动端适配"
+  ]
+}

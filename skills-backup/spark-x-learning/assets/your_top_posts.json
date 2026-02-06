@@ -1,0 +1,30 @@
+[
+  {
+    "id": "2015342075852796402",
+    "text": "Clawbot爆火背后的'夺命'真相... 小白千万别拿主力机试！伙伴们，我可能要先泼你们一盆冷水了， 关于 Clawbot (Clawd)：别光看它有多火，先看看它的'断头台'有多快。刚在测试环境跑通，第一反应不是惊艳，而是恐惧。",
+    "stats": {"views": 27000, "likes": 47, "replies": 18, "retweets": 4},
+    "metadata": {"strategy": "suspense", "narrative": "risk_warning_reversal", "hook_type": "warning_then_curiosity"},
+    "timestamp": "2026-01-24T16:00:00.000Z"
+  },
+  {
+    "id": "2015676622947394009",
+    "text": "伙伴们，你们对于新技术的好奇心我真的感受到了，我昨天告诉了你们它有多危险，建议小白别碰，没想到反倒昨天那篇火了",
+    "stats": {"views": 5900, "likes": 8, "replies": 8, "retweets": 0},
+    "metadata": {"strategy": "suspense", "narrative": "reversal_continuation"},
+    "timestamp": "2026-01-25T16:00:00.000Z"
+  },
+  {
+    "id": "2015311400202011080",
+    "text": "伙伴们，别再对着 Claude Code 口喷瞎聊了，那样真的只是在浪费 Token。我翻遍了 2026 年 1 月刚更新的官方 Interactive Mode 文档，发现大家最爱用的几个指令，官方定义其实完全不同。",
+    "stats": {"views": 9900, "likes": 33, "replies": 7, "retweets": 2},
+    "metadata": {"strategy": "surprise", "narrative": "misconception_reveal"},
+    "timestamp": "2026-01-24T16:00:00.000Z"
+  },
+  {
+    "id": "2013514259859177492",
+    "text": "今天真是不寻常的一天，X官方公布了他的算法。在平台的算法变了，以前那些小技巧基本没用了，用了反而容易出问题。",
+    "stats": {"views": 3400, "likes": 16, "replies": 12, "retweets": 0},
+    "metadata": {"strategy": "surprise", "narrative": "algorithm_disclosure"},
+    "timestamp": "2026-01-19T16:00:00.000Z"
+  }
+]

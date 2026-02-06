@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"node-1","type":"text","x":100,"y":100,"width":200,"height":100,"text":"项目起点\n(Start)","color":"#ff6b6b"},
+		{"id":"node-2","type":"text","x":400,"y":100,"width":200,"height":100,"text":"设计阶段\n(Design)","color":"#4ecdc4"},
+		{"id":"node-3","type":"text","x":700,"y":100,"width":200,"height":100,"text":"开发阶段\n(Development)","color":"#45b7d1"},
+		{"id":"node-4","type":"text","x":1000,"y":100,"width":200,"height":100,"text":"测试阶段\n(Testing)","color":"#f9ca24"},
+		{"id":"node-5","type":"text","x":1300,"y":100,"width":200,"height":100,"text":"发布\n(Release)","color":"#6c5ce7"},
+		{"id":"node-6","type":"text","x":400,"y":300,"width":250,"height":80,"text":"需求分析文档","color":"#a29bfe"},
+		{"id":"node-7","type":"text","x":700,"y":300,"width":250,"height":80,"text":"代码实现","color":"#a29bfe"},
+		{"id":"node-8","type":"text","x":1000,"y":300,"width":250,"height":80,"text":"测试用例","color":"#a29bfe"}
+	],
+	"edges":[
+		{"id":"edge-1","fromNode":"node-1","fromSide":"right","toNode":"node-2","toSide":"left","color":"#ff6b6b","width":3},
+		{"id":"edge-2","fromNode":"node-2","fromSide":"right","toNode":"node-3","toSide":"left","color":"#4ecdc4","width":3},
+		{"id":"edge-3","fromNode":"node-3","fromSide":"right","toNode":"node-4","toSide":"left","color":"#45b7d1","width":3},
+		{"id":"edge-4","fromNode":"node-4","fromSide":"right","toNode":"node-5","toSide":"left","color":"#f9ca24","width":3},
+		{"id":"edge-5","fromNode":"node-2","fromSide":"bottom","toNode":"node-6","toSide":"top","color":"#636e72","width":2},
+		{"id":"edge-6","fromNode":"node-3","fromSide":"bottom","toNode":"node-7","toSide":"top","color":"#636e72","width":2},
+		{"id":"edge-7","fromNode":"node-4","fromSide":"bottom","toNode":"node-8","toSide":"top","color":"#636e72","width":2}
+	],
+	"groups":[
+		{"id":"group-1","x":50,"y":50,"width":1500,"height":400,"label":"项目开发流程","color":"#74b9ff"}
+	]
+}
